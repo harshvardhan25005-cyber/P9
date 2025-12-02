@@ -1,0 +1,253 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>Daily Pulse - Online Magazine</title>
+    <style>
+        /* Very minimal CSS */
+        body {
+            font-family: Arial, sans-serif;
+            margin: 0;
+        }
+        header {
+            background: #811515;
+            color: #fff;
+            padding: 15px;
+            text-align: center;
+        }
+        nav {
+            background: #b85d5d;
+            padding: 10px;
+            text-align: center;
+        }
+        nav a {
+            margin: 0 10px;
+            text-decoration: none;
+            color: #333;
+            font-size: 14px;
+        }
+        .container {
+            display: flex;
+            padding: 10px;
+        }
+        .main {
+            width: 70%;
+            padding: 10px;
+        }
+        .sidebar {
+            width: 30%;
+            padding: 10px;
+            border-left: 1px solid #ddd;
+            box-sizing: border-box;
+        }
+        h2 {
+            margin-top: 0;
+        }
+        .featured {
+            border: 1px solid #aa5a5a;
+            padding: 10px;
+            margin-bottom: 15px;
+        }
+        .article {
+            border-bottom: 1px solid #eee;
+            padding: 8px 0;
+        }
+        .section-title {
+            background: #af5b5b;
+            padding: 5px 10px;
+            margin: 15px 0 5px 0;
+            font-weight: bold;
+        }
+        .subscription {
+            border: 1px solid #ddd;
+            padding: 10px;
+            margin-top: 10px;
+        }
+        input, select {
+            width: 100%;
+            padding: 5px;
+            margin: 5px 0;
+            box-sizing: border-box;
+        }
+        textarea {
+            width: 100%;
+            box-sizing: border-box;
+            padding: 5px;
+        }
+        button {
+            padding: 7px 15px;
+            margin-top: 5px;
+        }
+        footer {
+            text-align: center;
+            background: #f2f2f2;
+            padding: 10px;
+            font-size: 13px;
+            margin-top: 10px;
+        }
+    </style>
+</head>
+<body>
+
+<header>
+    <h1>Daily Pulse</h1>
+    <p>Your daily source for news, stories, and insights</p>
+</header>
+
+<nav>
+    <a href="#top-stories">Top Stories</a>
+    <a href="#world">World</a>
+    <a href="#technology">Technology</a>
+    <a href="#sports">Sports</a>
+    <a href="#lifestyle">Lifestyle</a>
+    <a href="#subscribe">Subscribe</a>
+</nav>
+
+<div class="container">
+
+    <!-- Main Content -->
+    <div class="main">
+
+        <!-- Featured Article -->
+        <section id="top-stories">
+            <div class="featured">
+                <h2>Featured Article</h2>
+                <h3>How Digital Media is Changing the World</h3>
+                <p>
+                    From social platforms to streaming services, digital media is shaping how we learn, work, and connect.
+                    Explore the biggest changes and what they mean for the future of news and entertainment.
+                </p>
+                <p><em>by Editorial Team • Today</em></p>
+            </div>
+        </section>
+
+        <!-- World Section -->
+        <section id="world">
+            <div class="section-title">World News</div>
+
+            <div class="article">
+                <h4>Global Leaders Meet for Climate Summit</h4>
+                <p>
+                    Representatives from over 100 countries gathered to discuss new climate targets, green energy, and sustainable
+                    development plans for the next decade.
+                </p>
+            </div>
+
+            <div class="article">
+                <h4>New Trade Agreements in Asia</h4>
+                <p>
+                    Several nations have signed new trade deals focusing on technology, manufacturing, and education exchange programs.
+                </p>
+            </div>
+        </section>
+
+        <!-- Technology Section -->
+        <section id="technology">
+            <div class="section-title">Technology</div>
+
+            <div class="article">
+                <h4>AI Tools Make Their Way Into Classrooms</h4>
+                <p>
+                    Schools and colleges are beginning to adopt artificial intelligence tools for learning assistance, grading, and content creation.
+                </p>
+            </div>
+
+            <div class="article">
+                <h4>Startups Focus on Sustainable Tech</h4>
+                <p>
+                    New startups are building eco-friendly technologies aimed at reducing waste and increasing energy efficiency.
+                </p>
+            </div>
+        </section>
+
+        <!-- Sports Section -->
+        <section id="sports">
+            <div class="section-title">Sports</div>
+
+            <div class="article">
+                <h4>City FC Wins the Championship</h4>
+                <p>
+                    In an intense final match, City FC secured the title with a dramatic last-minute goal that thrilled fans worldwide.
+                </p>
+            </div>
+
+            <div class="article">
+                <h4>Young Athletes to Watch This Season</h4>
+                <p>
+                    A new generation of athletes is rising in football, tennis, and athletics, breaking records and expectations.
+                </p>
+            </div>
+        </section>
+
+        <!-- Lifestyle Section -->
+        <section id="lifestyle">
+            <div class="section-title">Lifestyle</div>
+
+            <div class="article">
+                <h4>Minimalist Living: Less Stuff, More Life</h4>
+                <p>
+                    Discover simple steps to declutter your home, reduce stress, and focus on what truly matters.
+                </p>
+            </div>
+
+            <div class="article">
+                <h4>Healthy Recipes for Busy People</h4>
+                <p>
+                    Quick and easy meal ideas that are both nutritious and delicious for your everyday routine.
+                </p>
+            </div>
+        </section>
+
+    </div>
+
+    <!-- Sidebar -->
+    <!-- <aside class="sidebar">
+
+        <h3>Trending Articles</h3>
+        <ul>
+            <li>5 Ways to Stay Productive Working From Home</li>
+            <li>Top 10 Travel Spots for 2025</li>
+            <li>How to Start Investing with Small Savings</li>
+        </ul>
+
+        <h3>Editor's Picks</h3>
+        <ul>
+            <li>Inside the World of Indie Game Developers</li>
+            <li>The Rise of Remote Learning</li>
+            <li>Why Reading Books is Still Powerful</li>
+        </ul>
+
+        <section id="subscribe" class="subscription">
+            <h3>Subscribe to Daily Pulse</h3>
+            <p>Get the latest stories straight to your inbox.</p>
+            <form>
+                <label for="name">Full Name:</label>
+                <input type="text" id="name" name="name">
+
+                <label for="email">Email Address:</label>
+                <input type="email" id="email" name="email">
+
+                <label for="plan">Subscription Plan:</label>
+                <select id="plan" name="plan">
+                    <option>Free - Weekly Digest</option>
+                    <option>Monthly - All Access</option>
+                    <option>Yearly - Premium Access</option>
+                </select>
+
+                <label for="notes">Topics you like:</label>
+                <textarea id="notes" name="notes" rows="3" placeholder="e.g., Technology, Sports, Lifestyle"></textarea>
+
+                <button type="submit">Subscribe</button>
+            </form>
+        </section>
+
+    </aside> -->
+
+</div>
+
+<footer>
+    &copy; 2025 Daily Pulse Magazine • Contact: contact@dailypulse.com
+</footer>
+
+</body>
+</html>
